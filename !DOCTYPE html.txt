@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alexander Bobak | Portfolio</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin:0; background:#f4f4f4; color:#333; }
+        header { background:#004aad; color:#fff; padding:30px 0; text-align:center; }
+        header h1 { margin:0; font-size:2.5em; }
+        nav { background:#00337a; display:flex; justify-content:center; flex-wrap:wrap; }
+        nav a { color:#fff; padding:15px 25px; text-decoration:none; font-weight:bold; }
+        nav a:hover { background:#002060; }
+        section { padding:50px 20px; max-width:1000px; margin:auto; }
+        h2 { color:#004aad; text-align:center; }
+        .bio, .career-goals { max-width:800px; margin:auto; margin-bottom:30px; }
+        .portfolio-item { background:#fff; padding:20px; margin-bottom:20px; border:1px solid #ccc; }
+        .portfolio-item img { max-width:100%; height:auto; margin-bottom:10px; }
+        .contact a { color:#004aad; text-decoration:none; font-weight:bold; }
+        .contact a:hover { text-decoration:underline; }
+        footer { background:#00337a; color:#fff; text-align:center; padding:20px 0; }
+        button.download { background:#004aad; color:#fff; padding:10px 15px; border:none; cursor:pointer; font-weight:bold; margin-top:10px; }
+        button.download:hover { background:#002060; }
+        @media(max-width:600px){ nav a { flex:1 0 100%; text-align:center; } }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Alexander Bobak</h1>
+    <p>BBA Student | Supply Chain & Marketing | Collegiate Athlete | Customer-Focused Leader</p>
+</header>
+
+<nav>
+    <a href="#about">About Me</a>
+    <a href="#resume">Resume</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+    <div class="bio">
+        <p>Hi, I’m Alexander Bobak, a University of Memphis student pursuing a BBA with a dual major in Supply Chain Management and Marketing. Balancing academics and athletics as a Division I cross country and track athlete has taught me leadership, time management, and teamwork at a high level. Professionally, I’ve gained hands-on experience in supply chain operations and customer service through my internship at International Paper and roles at Fleet Feet and Gazelle Sports. I enjoy solving problems, optimizing processes, and delivering meaningful results in both business and team settings.</p>
+    </div>
+    <div class="career-goals">
+        <p>My goal is to leverage my academic knowledge, professional experience, and leadership skills to excel in operations and marketing roles that drive efficiency, customer satisfaction, and business growth. I am passionate about contributing to innovative, high-performing teams while continuing to grow as a leader in the business world.</p>
+    </div>
+</section>
+
+<section id="resume">
+    <h2>Resume</h2>
+    <p>You can view my professional resume below or download it as a PDF.</p>
+    <iframe src="Alexander_Bobak_Resume.html" style="width:100%; height:600px; border:1px solid #ccc;"></iframe>
+    <br>
+    <a href="Alexander_Bobak_Resume.pdf" download><button class="download">Download PDF</button></a>
+</section>
+
+<section id="portfolio">
+    <h2>Portfolio</h2>
+
+    <div class="portfolio-item">
+        <img src="images/portfolio1.jpg" alt="International Paper Project">
+        <h3>International Paper Internship Project</h3>
+        <p>Worked on supply chain optimization, SAP ticket troubleshooting, and logistics process improvements, enhancing efficiency and operational accuracy.</p>
+    </div>
+
+    <div class="portfolio-item">
+        <img src="images/portfolio2.jpg" alt="Marketing Project">
+        <h3>Marketing Campaigns</h3>
+        <p>Created social media graphics and content for class projects and promotional campaigns, demonstrating branding and design skills.</p>
+    </div>
+
+    <div class="portfolio-item">
+        <img src="images/portfolio3.jpg" alt="Athletics Highlights">
+        <h3>Athletics Highlights</h3>
+        <p>Represented the University of Memphis in cross country and track competitions, developing leadership, teamwork, and time management skills.</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:abobak@memphis.edu">abobak@memphis.edu</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/alexander-bobak-5b8982350/" target="_blank">www.linkedin.com/in/alexander-bobak-5b8982350</a></p>
+</section>
+
+<footer>
+    <p>© 2025 Alexander Bobak</p>
+</footer>
+
+</body>
+</html>

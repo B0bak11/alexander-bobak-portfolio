@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alexander Bobak Resume</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; line-height: 1.6; color: #333; background-color: #fff; }
+        h1, h2 { color: #004aad; }
+        h1 { font-size: 2em; margin-bottom: 5px; }
+        h2 { font-size: 1.5em; margin-top: 30px; border-bottom: 2px solid #004aad; padding-bottom: 5px; }
+        p, li { font-size: 1em; }
+        ul { margin-top: 5px; }
+        .section { margin-bottom: 20px; }
+        .contact-info a { color: #004aad; text-decoration: none; }
+        .contact-info a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+
+<h1>Alexander Bobak</h1>
+<div class="contact-info">
+    <p>Email: <a href="mailto:abobak@memphis.edu">abobak@memphis.edu</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/alexander-bobak-5b8982350/" target="_blank">linkedin.com/in/alexander-bobak-5b8982350</a></p>
+</div>
+
+<div class="section">
+    <h2>Education</h2>
+    <p><strong>University of Memphis, Memphis, TN</strong></p>
+    <ul>
+        <li>Bachelor of Business Administration</li>
+        <li>Double Major: Supply Chain Management & Marketing</li>
+        <li>Expected Graduation: May 2026</li>
+        <li>GPA: 3.6</li>
+    </ul>
+</div>
+
+<div class="section">
+    <h2>Experience</h2>
+    <p><strong>Facility Attendant</strong> – University of Memphis Campus Rec Center (Aug 2024 – Present)</p>
+    <ul>
+        <li>Oversee gym operations, assisting members with equipment and facility use.</li>
+        <li>Monitor safety protocols and maintain clean workout spaces.</li>
+        <li>Process memberships and provide customer support.</li>
+    </ul>
+
+    <p><strong>Sales Associate</strong> – Fleet Feet Memphis, TN (Aug 2023 – Jan 2024)</p>
+    <ul>
+        <li>Provided expert shoe fittings and product recommendations to enhance customer experience.</li>
+        <li>Managed inventory and restocking to maintain efficient store operations.</li>
+        <li>Assisted with marketing events and promotions to drive sales.</li>
+    </ul>
+
+    <p><strong>Retail Associate</strong> – Gazelle Sports, Northville, MI (Feb 2023 – Aug 2023)</p>
+    <ul>
+        <li>Educated customers on footwear and apparel, leading to increased sales.</li>
+        <li>Processed transactions and handled returns, ensuring high customer satisfaction.</li>
+        <li>Assisted in organizing community running events and brand partnerships.</li>
+    </ul>
+
+    <p><strong>Guest Services & Attendant</strong> – Zap Zone, Farmington, MI (Mar 2021 – Aug 2021)</p>
+    <ul>
+        <li>Delivered fast, friendly service in a high-volume environment.</li>
+        <li>Assisted in training new employees on food prep and service protocols.</li>
+        <li>Maintained high cleanliness and quality standards to ensure compliance.</li>
+    </ul>
+
+    <p><strong>Internship / International Paper</strong></p>
+    <ul>
+        <li>Worked on supply chain optimization and logistics process improvements.</li>
+        <li>Troubleshot SAP tickets and improved operational efficiency.</li>
+        <li>Collaborated with cross-functional teams to enhance workflow and accuracy.</li>
+    </ul>
+</div>
+
+<div class="section">
+    <h2>Athletics</h2>
+    <p><strong>Collegiate Athlete – Cross Country & Track</strong> – University of Memphis (2023 – Present)</p>
+    <ul>
+        <li>Compete at the collegiate level while balancing academics and athletics.</li>
+        <li>Develop leadership, teamwork, and time management skills.</li>
+        <li>Represent the university at regional and national competitions.</li>
+    </ul>
+</div>
+
+<div class="section">
+    <h2>Honors & Awards</h2>
+    <ul>
+        <li>Academic Scholarship Recipient (2023 – Present)</li>
+        <li>Athletic Scholarship Recipient (2023 – Present)</li>
+        <li>Dean’s List (2023 – Present)</li>
+        <li>Cross Country Newcomer of The Year Award (2024)</li>
+    </ul>
+</div>
+
+<div class="section">
+    <h2>Activities & Volunteer</h2>
+    <ul>
+        <li>Volunteer – The Salvation Army (2019 – 2023)</li>
+        <li>Volunteer/Coach – Michigan Special Olympics (2019 – 2023)</li>
+    </ul>
+</div>
+
+</body>
+</html>
